@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:57:14.173690",
+  "generated_at": "2026-11-29T11:46:48.263484",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.166",
@@ -500,8 +500,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T04:40:33.724439+00:00",
-          "next_refresh_at": "2026-11-29T04:40:33.724439+00:00"
+          "sampled_at": "2026-11-29T11:46:49.454417+00:00",
+          "next_refresh_at": "2026-11-30T11:46:49.454417+00:00"
         }
       }
     },
@@ -646,8 +646,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T04:40:33.724439+00:00",
-          "next_refresh_at": "2026-11-29T04:40:33.724439+00:00"
+          "sampled_at": "2026-11-29T11:46:49.454417+00:00",
+          "next_refresh_at": "2026-11-30T11:46:49.454417+00:00"
         }
       }
     },
@@ -735,8 +735,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T04:40:33.724439+00:00",
-          "next_refresh_at": "2026-11-29T04:40:33.724439+00:00"
+          "sampled_at": "2026-11-29T11:46:49.454417+00:00",
+          "next_refresh_at": "2026-11-30T11:46:49.454417+00:00"
         }
       }
     },
@@ -1374,8 +1374,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T04:40:33.724439+00:00",
-          "next_refresh_at": "2026-11-29T04:40:33.724439+00:00"
+          "sampled_at": "2026-11-29T11:46:49.454417+00:00",
+          "next_refresh_at": "2026-11-30T11:46:49.454417+00:00"
         }
       }
     },
@@ -2589,6 +2589,72 @@
           "next_refresh_at": "2026-11-29T14:02:08.379189+00:00"
         }
       }
+    },
+    {
+      "activity_id": "21163998917",
+      "date": "2026-11-29",
+      "start_datetime": "2026-11-29T08:10:07",
+      "type": "Unknown",
+      "name": "",
+      "interval_summary": null,
+      "intervals": [],
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "unknown",
+        "thirds": [
+          [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            0,
+            0,
+            0,
+            null
+          ]
+        ],
+        "issues": [
+          "streams_transient",
+          "missing_or_invalid_time"
+        ],
+        "cache": {
+          "activity_key": "513dfed534dc4b0d299686a6834cda1409d37ac7dfa70eb2dd115075a8f43f72",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": null,
+          "next_refresh_at": "2026-11-29T12:46:49.454417+00:00",
+          "status": "unavailable",
+          "failures": 1
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -2693,12 +2759,12 @@
         "source_icu_sync_date": "2026-11-26T18:43:39.744+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-11-26T21:51:51.448140",
-        "last_attempt": "2026-11-29T02:57:14.173690",
+        "last_attempt": "2026-11-29T11:46:48.263484",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-11-29T03:27:14.173690"
+        "next_retry_at": "2026-11-29T12:16:48.263484"
       }
     },
     "i215680831": {
@@ -2712,12 +2778,12 @@
         "source_icu_sync_date": "2026-11-28T12:48:34.791+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-11-28T14:02:06.489066",
-        "last_attempt": "2026-11-29T02:57:14.173690",
+        "last_attempt": "2026-11-29T11:46:48.263484",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-11-29T03:02:14.173690"
+        "next_retry_at": "2026-11-29T11:51:48.263484"
       }
     }
   }
