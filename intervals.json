@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:42:48.004395",
+  "generated_at": "2026-12-03T18:43:59.852587",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.166",
@@ -91,8 +91,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-01T20:49:27.580759+00:00",
-          "next_refresh_at": "2026-12-02T20:49:27.580759+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     },
@@ -730,8 +730,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-01T20:49:27.580759+00:00",
-          "next_refresh_at": "2026-12-02T20:49:27.580759+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     },
@@ -843,8 +843,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-02T16:42:50.218449+00:00",
-          "next_refresh_at": "2026-12-03T16:42:50.218449+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     },
@@ -932,8 +932,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-02T16:42:50.218449+00:00",
-          "next_refresh_at": "2026-12-03T16:42:50.218449+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     },
@@ -1941,8 +1941,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-01T20:49:27.580759+00:00",
-          "next_refresh_at": "2026-12-02T20:49:27.580759+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     },
@@ -2494,8 +2494,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-01T20:49:27.580759+00:00",
-          "next_refresh_at": "2026-12-02T20:49:27.580759+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     },
@@ -2607,8 +2607,97 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-02T16:42:50.218449+00:00",
-          "next_refresh_at": "2026-12-03T16:42:50.218449+00:00"
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i217919192",
+      "date": "2026-12-03",
+      "start_datetime": "2026-12-03T17:23:39",
+      "type": "MountainBikeRide",
+      "name": "Sessione di mountain biking pomeridiana",
+      "interval_summary": [
+        "1x 1h46m 118bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "6365s@118bpm50rpm",
+          "duration_secs": 6365,
+          "moving_secs": 6365,
+          "start_secs": 0,
+          "end_secs": 6365,
+          "avg_hr": 118,
+          "max_hr": 176,
+          "min_hr": 65,
+          "avg_cadence": 49.534885,
+          "zone": 1
+        }
+      ],
+      "zone_basis": "hr",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            2121,
+            null,
+            null,
+            124.7,
+            56.7,
+            0.0,
+            99.95,
+            99.95,
+            null
+          ],
+          [
+            2121,
+            4242,
+            null,
+            null,
+            122.9,
+            51.4,
+            0.0,
+            100.0,
+            100.0,
+            null
+          ],
+          [
+            4242,
+            6364,
+            null,
+            null,
+            106.7,
+            40.5,
+            0.0,
+            100.0,
+            100.0,
+            null
+          ]
+        ],
+        "efforts": [
+          [
+            0,
+            6365,
+            null,
+            118,
+            49.534885
+          ]
+        ],
+        "issues": [
+          "efforts_from_interval_cache"
+        ],
+        "cache": {
+          "activity_key": "448c26747a1cd6c4f611a8c4103969f19b22a617c2c89af6ebc021411b013ce1",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
+          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
         }
       }
     }
@@ -2733,12 +2822,31 @@
         "source_icu_sync_date": "2026-12-02T15:17:47.352+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-01T20:49:24.743307",
-        "last_attempt": "2026-12-02T16:42:48.004395",
+        "last_attempt": "2026-12-03T18:43:59.852587",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-02T16:47:48.004395"
+        "next_retry_at": "2026-12-03T18:48:59.852587"
+      }
+    },
+    "i217919192": {
+      "date": "2026-12-03",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-03T18:43:59.852587",
+        "last_attempt": "2026-12-03T18:43:59.852587",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-03T18:17:22.831+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-03T18:43:59.852587",
+        "last_attempt": "2026-12-03T18:43:59.852587",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-03T18:48:59.852587"
       }
     }
   }
