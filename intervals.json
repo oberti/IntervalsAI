@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:43:59.852587",
+  "generated_at": "2026-12-04T09:53:37.254159",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.166",
@@ -7,95 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i212210732",
-      "date": "2026-11-19",
-      "start_datetime": "2026-11-19T17:29:51",
-      "type": "MountainBikeRide",
-      "name": "Citt\u00e0 alta",
-      "interval_summary": [
-        "1x 2h7m 108bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "7677s@108bpm48rpm",
-          "duration_secs": 7677,
-          "moving_secs": 7677,
-          "start_secs": 0,
-          "end_secs": 7677,
-          "avg_hr": 108,
-          "max_hr": 167,
-          "min_hr": 66,
-          "avg_cadence": 47.655987,
-          "zone": 1
-        }
-      ],
-      "zone_basis": "hr",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            2558,
-            null,
-            null,
-            110.2,
-            55.8,
-            0.0,
-            100.0,
-            100.0,
-            null
-          ],
-          [
-            2558,
-            5117,
-            null,
-            null,
-            110.0,
-            39.9,
-            0.0,
-            100.0,
-            100.0,
-            null
-          ],
-          [
-            5117,
-            7676,
-            null,
-            null,
-            105.0,
-            47.3,
-            0.0,
-            100.0,
-            100.0,
-            null
-          ]
-        ],
-        "efforts": [
-          [
-            0,
-            7677,
-            null,
-            108,
-            47.655987
-          ]
-        ],
-        "issues": [
-          "efforts_from_interval_cache"
-        ],
-        "cache": {
-          "activity_key": "8a48657ce0879117db2309cead91ab15f917933f593263d425c009bda5fca2f2",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-03T18:44:01.574878+00:00",
-          "next_refresh_at": "2026-12-04T18:44:01.574878+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i212802177",
       "date": "2026-11-21",
@@ -2703,24 +2614,6 @@
     }
   ],
   "fetch_state": {
-    "i212210732": {
-      "date": "2026-11-19",
-      "intervals": {
-        "attempts": 2,
-        "first_seen": "2026-11-20T16:01:58.501209",
-        "last_attempt": "2026-11-23T09:41:59.069684",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-23T07:57:30.256+00:00"
-      },
-      "streams": {
-        "attempts": 8,
-        "first_seen": "2026-11-20T16:01:58.501209",
-        "last_attempt": "2026-11-22T20:59:42.008002",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i212802177": {
       "date": "2026-11-21",
       "intervals": {
@@ -2822,12 +2715,12 @@
         "source_icu_sync_date": "2026-12-02T15:17:47.352+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-01T20:49:24.743307",
-        "last_attempt": "2026-12-03T18:43:59.852587",
+        "last_attempt": "2026-12-04T09:53:37.254159",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-03T18:48:59.852587"
+        "next_retry_at": "2026-12-04T09:58:37.254159"
       }
     },
     "i217919192": {
@@ -2841,12 +2734,12 @@
         "source_icu_sync_date": "2026-12-03T18:17:22.831+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-03T18:43:59.852587",
-        "last_attempt": "2026-12-03T18:43:59.852587",
+        "last_attempt": "2026-12-04T09:53:37.254159",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-03T18:48:59.852587"
+        "next_retry_at": "2026-12-04T09:58:37.254159"
       }
     }
   }
