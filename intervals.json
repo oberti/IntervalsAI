@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:40:57.738657",
+  "generated_at": "2026-12-09T18:48:01.831554",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.166",
@@ -2862,12 +2862,12 @@
           "efforts_from_interval_cache"
         ],
         "cache": {
-          "activity_key": "4117b5e08a8db444294427f70114d2ccafe4a864d0e73068177076f6a6d81357",
+          "activity_key": "c45d48fb47499ddb66b3a12106fa52e436a0edfb167772f0607fe51e204a04cb",
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-09T04:40:58.961780+00:00",
-          "next_refresh_at": "2026-12-10T04:40:58.961780+00:00"
+          "sampled_at": "2026-12-09T18:48:06.539409+00:00",
+          "next_refresh_at": "2026-12-10T18:48:06.539409+00:00"
         }
       }
     },
@@ -2957,8 +2957,8 @@
         },
         {
           "type": "RECOVERY",
-          "duration_secs": 605,
-          "moving_secs": 605,
+          "duration_secs": 606,
+          "moving_secs": 606,
           "start_secs": 3721,
           "end_secs": 4326,
           "avg_power": 188,
@@ -2970,13 +2970,13 @@
           "zone": 3,
           "w_bal_start": 12891,
           "w_bal_end": 12361,
-          "training_load": 11.410569
+          "training_load": 11.429429
         },
         {
           "type": "WORK",
           "label": "316s@217w79rpm",
-          "duration_secs": 313,
-          "moving_secs": 313,
+          "duration_secs": 312,
+          "moving_secs": 312,
           "start_secs": 4326,
           "end_secs": 4639,
           "avg_power": 212,
@@ -2988,7 +2988,7 @@
           "zone": 3,
           "w_bal_start": 12368,
           "w_bal_end": 12827,
-          "training_load": 6.1933656
+          "training_load": 6.1735787
         },
         {
           "type": "RECOVERY",
@@ -3204,12 +3204,12 @@
           "efforts_from_interval_cache"
         ],
         "cache": {
-          "activity_key": "fe94241248f16361bfc9ea7b62efe8f74c7ce7347b30531f621a020d3021e8d0",
+          "activity_key": "4f455971c3a651e261f9667f7d6c1402851f65b311f9aa1296bd9f1e6a92ebc1",
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-08T19:42:46.376486+00:00",
-          "next_refresh_at": "2026-12-09T19:42:46.376486+00:00"
+          "sampled_at": "2026-12-09T18:48:06.539409+00:00",
+          "next_refresh_at": "2026-12-10T18:48:06.539409+00:00"
         }
       }
     }
@@ -3326,39 +3326,38 @@
     "i218990239": {
       "date": "2026-12-06",
       "intervals": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-06T17:46:24.043478",
-        "last_attempt": "2026-12-06T17:46:24.043478",
+        "last_attempt": "2026-12-09T18:48:01.831554",
         "status": "ok",
         "reason": "ok",
-        "source_icu_sync_date": "2026-12-06T11:32:20.234+00:00"
+        "source_icu_sync_date": "2026-12-09T13:56:11.807+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-06T17:46:24.043478",
-        "last_attempt": "2026-12-09T04:40:57.738657",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-09T05:10:57.738657"
+        "last_attempt": "2026-12-09T18:48:01.831554",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i219876964": {
       "date": "2026-12-08",
       "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-08T19:42:43.673754",
-        "last_attempt": "2026-12-08T19:42:43.673754",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-08T11:10:44.636+00:00"
-      },
-      "streams": {
         "attempts": 2,
         "first_seen": "2026-12-08T19:42:43.673754",
-        "last_attempt": "2026-12-09T04:40:57.738657",
+        "last_attempt": "2026-12-09T18:48:01.831554",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-09T08:59:35.812+00:00"
+      },
+      "streams": {
+        "attempts": 3,
+        "first_seen": "2026-12-08T19:42:43.673754",
+        "last_attempt": "2026-12-09T18:48:01.831554",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-09T04:45:57.738657"
+        "next_retry_at": "2026-12-09T18:53:01.831554"
       }
     }
   }
