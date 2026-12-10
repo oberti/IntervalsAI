@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:47:54.869208+00:00",
+  "generated_at": "2026-12-10T08:11:03.586784+00:00",
   "schema_version": 1,
   "version": "3.166",
   "script_hash": "a1f1943c4e8c",
@@ -8,13 +8,13 @@
   "refresh": {
     "status": "ok",
     "consistency": "endpoints_disagree",
-    "last_success_at": "2026-12-09T18:47:54.869208+00:00",
-    "last_content_change_at": "2026-11-18T17:56:33.501473+00:00",
+    "last_success_at": "2026-12-10T08:11:03.586784+00:00",
+    "last_content_change_at": "2026-12-10T08:11:03.586784+00:00",
     "refresh_interval_secs": 21600
   },
   "counts": {
-    "folders": 27,
-    "workouts": 396
+    "folders": 28,
+    "workouts": 397
   },
   "folders": [
     {
@@ -871,6 +871,22 @@
       "activity_types": [],
       "num_workouts": 0,
       "workout_ids": []
+    },
+    {
+      "id": 1137974,
+      "type": "FOLDER",
+      "name": "Coaching file",
+      "description": null,
+      "visibility": "PRIVATE",
+      "read_only_workouts": false,
+      "can_edit": true,
+      "upstream_num_workouts": 0,
+      "start_date_local": null,
+      "activity_types": [],
+      "num_workouts": 1,
+      "workout_ids": [
+        407
+      ]
     }
   ],
   "workouts": [
@@ -68383,6 +68399,32 @@
       }
     },
     {
+      "id": 407,
+      "name": "Protocol",
+      "type": "NOTE",
+      "sub_type": null,
+      "indoor": false,
+      "description": "",
+      "moving_time": 0,
+      "distance": null,
+      "icu_training_load": null,
+      "icu_intensity": null,
+      "target": null,
+      "targets": null,
+      "tags": null,
+      "carbs_per_hour": null,
+      "day": null,
+      "days": null,
+      "for_week": false,
+      "hide_from_athlete": false,
+      "folder_id": 1137974,
+      "folder_name": "Coaching file",
+      "updated": "2026-12-10T07:48:26.079+00:00",
+      "source_endpoint": "workouts",
+      "has_workout_doc": false,
+      "workout_doc": null
+    },
+    {
       "id": 1812,
       "name": "SCT-RPE",
       "type": "Ride",
@@ -68565,12 +68607,12 @@
     }
   ],
   "fetch_state": {
-    "last_attempt_at": "2026-12-09T18:47:54.869208+00:00",
+    "last_attempt_at": "2026-12-10T08:11:03.586784+00:00",
     "consecutive_failures": 0,
-    "next_attempt_after": "2026-12-10T00:47:54.869208+00:00",
+    "next_attempt_after": "2026-12-10T14:11:03.586784+00:00",
     "last_error": null,
-    "content_digest": "sha256:3aa924822bacb0d870aefe5d62f9bedb099bfe70592aa791539fa6bd2316fa9c",
-    "endpoint_mismatch_count": 322,
+    "content_digest": "sha256:c90c07accfbfe1dd8a9c4a84983a08126ea524180cb2e1110c083340533f969d",
+    "endpoint_mismatch_count": 323,
     "endpoint_mismatch_ids": [
       1812,
       168,
