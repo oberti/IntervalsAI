@@ -5,7 +5,7 @@ for Section 11 coaching.
 
 ![Sync Status](https://github.com/oberti/IntervalsAI/actions/workflows/auto-sync.yml/badge.svg)
 
-**Last successful sync:** 2026-12-10 08:11:17 UTC
+**Last successful sync:** 2026-12-11 01:55:02 UTC
 
 ## Sync Now
 
